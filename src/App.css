@@ -1,0 +1,62 @@
+.App {
+  display: flex;
+  height: 100vh;
+  font-family: sans-serif;
+}
+
+/* 左側編輯區塊 */
+.editor-pane {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #ccc;
+}
+
+.editor-pane textarea {
+  width: 100%;
+  height: 50%;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  resize: none;
+  outline: none;
+  padding: 20px;
+  font-size: 16px;
+  box-sizing: border-box;
+  background-color: #f8f8f8;
+}
+
+.editor-pane.preview { /* 修正了這裡 */
+  width: 100%;
+  height: 50%;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+/* 右側匯入區塊 */
+.importer-pane {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  background-color: #e9e9e9;
+}
+
+.importer-pane.controls { /* 修正了這裡 */
+  padding: 10px;
+  background-color: #f1f1f1;
+  border-bottom: 1px solid #ccc;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.importer-pane.image-container { /* 修正了這裡 */
+  flex-grow: 1;
+  position: relative; /* 這是 react-easy-crop 正常運作所必需的 */
+}
+
+.importer-pane.image-container p { /* 修正了這裡 */
+  text-align: center;
+  margin-top: 50px;
+  color: #888;
+}
