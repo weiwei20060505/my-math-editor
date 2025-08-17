@@ -1,0 +1,16 @@
+/* 右側預覽區塊 */
+.preview-pane {
+  width: 100%; /* Preview component will be placed in a 50% width container in App.js */
+  height: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  background-color: #ffffff;
+}
+
+/* Katex 公式樣式調整 */
+.preview-pane .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 10px;
+}
